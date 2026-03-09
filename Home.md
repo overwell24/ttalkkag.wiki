@@ -1,1 +1,1 @@
-Welcome to the ttalkkag wiki!
+딸깍 개발 과정 정리
